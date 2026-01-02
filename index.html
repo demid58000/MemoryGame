@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 Игра на Память</h1>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Ходы:</span>
+                    <span id="moves">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Время:</span>
+                    <span id="timer">0:00</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Совпадения:</span>
+                    <span id="matches">0/8</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-controls">
+            <button id="newGameBtn" class="btn btn-primary">Новая игра</button>
+            <select id="difficulty" class="btn btn-secondary">
+                <option value="easy">Легко (4x4)</option>
+                <option value="medium" selected>Средне (4x4)</option>
+                <option value="hard">Сложно (6x4)</option>
+            </select>
+        </div>
+
+        <div id="gameBoard" class="game-board"></div>
+
+        <div id="winModal" class="modal">
+            <div class="modal-content">
+                <h2>🎉 Поздравляем!</h2>
+                <p>Вы нашли все пары!</p>
+                <div class="final-stats">
+                    <p>Ходы: <span id="finalMoves">0</span></p>
+                    <p>Время: <span id="finalTime">0:00</span></p>
+                </div>
+                <button id="playAgainBtn" class="btn btn-primary">Играть снова</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
